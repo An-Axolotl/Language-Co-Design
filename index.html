@@ -4,6 +4,57 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Language to Co-Design (L2D): Towards Self Evolving Robots</title>
+    <meta name="description" content="L2D (Language to Co-Design) is a training-free robot co-design framework from UC San Diego that turns a natural-language prompt and a stock robot into an optimized body, controller, and 3D-printable parts, demonstrated on arms, grippers, hands, quadrupeds, and humanoids.">
+    <meta name="keywords" content="L2D, Language to Co-Design, Language to Design, robot co-design, codesign, co-design, robot design, morphology optimization, design and control co-optimization, computational design, embodied AI, large language models, LLM for robotics, robotics, robot learning, legged robots, quadruped, humanoid, robot arm, gripper, 3D printing, fabrication, sim-to-real, Unitree Go2, UC San Diego">
+    <meta name="author" content="Kehlani Fay, Michael T. Tolley, Sha Yi, Xiaolong Wang">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://an-axolotl.github.io/Language-Co-Design/">
+
+    <!-- Open Graph / social previews -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="L2D: Language to Co-Design">
+    <meta property="og:title" content="Language to Co-Design (L2D): Towards Self Evolving Robots">
+    <meta property="og:description" content="L2D (Language to Co-Design) is a training-free robot co-design framework from UC San Diego that turns a natural-language prompt and a stock robot into an optimized body, controller, and 3D-printable parts, demonstrated on arms, grippers, hands, quadrupeds, and humanoids.">
+    <meta property="og:url" content="https://an-axolotl.github.io/Language-Co-Design/">
+    <meta property="og:image" content="https://an-axolotl.github.io/Language-Co-Design/figures/teaser_v76.jpg">
+    <meta property="og:image:width" content="2400">
+    <meta property="og:image:height" content="1328">
+    <meta property="og:image:alt" content="L2D co-designs robots from a prompt: a UR5e, a Go2 quadruped, a G1 humanoid and a Franka gripper.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Language to Co-Design (L2D): Towards Self Evolving Robots">
+    <meta name="twitter:description" content="L2D (Language to Co-Design) is a training-free robot co-design framework from UC San Diego that turns a natural-language prompt and a stock robot into an optimized body, controller, and 3D-printable parts, demonstrated on arms, grippers, hands, quadrupeds, and humanoids.">
+    <meta name="twitter:image" content="https://an-axolotl.github.io/Language-Co-Design/figures/teaser_v76.jpg">
+
+    <!-- Google Scholar -->
+    <meta name="citation_title" content="Language to Co-Design (L2D): Towards Self Evolving Robots">
+    <meta name="citation_author" content="Fay, Kehlani">
+    <meta name="citation_author" content="Tolley, Michael T.">
+    <meta name="citation_author" content="Yi, Sha">
+    <meta name="citation_author" content="Wang, Xiaolong">
+    <meta name="citation_publication_date" content="2026/12">
+    <meta name="citation_arxiv_id" content="2612.06259">
+    <meta name="citation_pdf_url" content="https://arxiv.org/pdf/2612.06259">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ScholarlyArticle",
+      "headline": "Language to Co-Design (L2D): Towards Self Evolving Robots",
+      "alternativeHeadline": "L2D: Language to Co-Design",
+      "description": "L2D (Language to Co-Design) is a training-free robot co-design framework from UC San Diego that turns a natural-language prompt and a stock robot into an optimized body, controller, and 3D-printable parts, demonstrated on arms, grippers, hands, quadrupeds, and humanoids.",
+      "url": "https://an-axolotl.github.io/Language-Co-Design/",
+      "image": "https://an-axolotl.github.io/Language-Co-Design/figures/teaser_v76.jpg",
+      "datePublished": "2026-12",
+      "sameAs": ["https://arxiv.org/abs/2612.06259"],
+      "keywords": ["L2D", "robot co-design", "codesign", "robotics", "morphology optimization", "large language models", "embodied AI", "3D printing", "quadruped", "humanoid", "robot arm"],
+      "author": [
+        {"@type": "Person", "name": "Kehlani Fay", "affiliation": {"@type": "Organization", "name": "University of California, San Diego"}},
+        {"@type": "Person", "name": "Michael T. Tolley", "url": "https://tolley.eng.ucsd.edu/", "affiliation": {"@type": "Organization", "name": "University of California, San Diego"}},
+        {"@type": "Person", "name": "Sha Yi", "url": "https://yswhynot.github.io/", "affiliation": {"@type": "Organization", "name": "University of California, San Diego"}},
+        {"@type": "Person", "name": "Xiaolong Wang", "url": "https://xiaolonw.github.io/", "affiliation": {"@type": "Organization", "name": "University of California, San Diego"}}
+      ]
+    }
+    </script>
     <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🤖</text></svg>">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -54,6 +105,7 @@
         }
 
         .authors-inline { font-size: 1rem; color: var(--body); margin-bottom: 28px; font-style: italic; }
+        .affil-inline { font-size: 0.9rem; color: var(--secondary); margin: -20px 0 28px; }
         .authors-inline a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
 
         .link-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-bottom: 8px; }
@@ -206,7 +258,9 @@
 <header>
     <h1>Language to Co-Design (L2D): Towards Self Evolving Robots</h1>
     <div class="authors-inline">Kehlani Fay, <a href="https://tolley.eng.ucsd.edu/" target="_blank" rel="noopener">Michael T. Tolley</a>, <a href="https://yswhynot.github.io/" target="_blank" rel="noopener">Sha Yi</a>, <a href="https://xiaolonw.github.io/" target="_blank" rel="noopener">Xiaolong Wang</a></div>
+    <div class="affil-inline">University of California, San Diego</div>
     <div class="link-row">
+        <a href="https://arxiv.org/abs/2612.06259" class="link-pill" target="_blank" rel="noopener">📄 arXiv</a>
         <a href="#videos" class="link-pill primary">🎬 Task Videos</a>
         <a href="#real-world" class="link-pill">🤖 Real World</a>
         <a href="#transfer" class="link-pill">🔁 Transfer</a>
@@ -215,7 +269,7 @@
 </header>
 
 <div class="hero-wrap">
-    <img src="figures/teaser_v76.jpg?v=20261201" alt="Prompt, generation and deployment for four robots: a UR5e throwing a ball, a Go2 jumping a hurdle, a G1 humanoid shooting free throws and a Franka gripper moving a can between bins." loading="eager">
+    <img src="figures/teaser_v76.jpg?v=20261201" alt="L2D robot co-design from a language prompt: generation and deployment for four robots: a UR5e throwing a ball, a Go2 jumping a hurdle, a G1 humanoid shooting free throws and a Franka gripper moving a can between bins." loading="eager">
     <div class="hero-caption">Prompt + stock robot &rarr; co-designed body, controller, and printable parts.</div>
 </div>
 
