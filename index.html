@@ -210,38 +210,7 @@
         footer { padding: 40px 24px 48px; text-align: center; font-size: 0.85rem; color: var(--muted); border-top: 1px solid var(--border); }
         footer a { color: var(--secondary); }
 
-        /* ---------- Hero showcase: one task at a time, stock vs. L2D ---------- */
-        .hero-video video { filter: blur(3px) saturate(0.9); transform: scale(1.04); }
-        .hero h1 { font-size: clamp(2.1rem, 4vw, 3.4rem); margin-bottom: 6px; }
-        .hero-nav { padding: 12px 28px; }
-        .hero .authors { font-size: clamp(0.95rem, 1.4vw, 1.12rem); }
-        .hero .btn { padding: 7px 18px; font-size: 0.92rem; }
-        .hero-foot { padding-bottom: 12px; }
-        .hero .subtitle { margin-bottom: 12px; font-size: clamp(1.15rem, 2vw, 1.6rem); }
-        .hero .affil { margin-bottom: 14px; }
-        .hero-body { justify-content: flex-start; padding-top: 8px; padding-bottom: 20px; }
-        .showcase { width: min(1040px, 100%, max(640px, calc((100vh - 480px) * 3.56))); margin-top: 22px; background: rgba(255,255,255,0.97); color: #262626; border-radius: 14px; overflow: hidden;
-                    box-shadow: 0 20px 60px rgba(0,0,0,0.45); text-align: left; }
-        .sc-head { display: flex; align-items: baseline; gap: 18px; padding: 11px 20px 10px; border-bottom: 1px solid #ececec; }
-        .sc-task { flex-shrink: 0; display: flex; align-items: baseline; gap: 10px; }
-        .sc-name { font-family: var(--sans); font-size: 1.3rem; font-weight: 600; }
-        .sc-robot { font-family: var(--sans); font-size: 0.72rem; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: #8a8a8a; }
-        .sc-prompt { font-family: var(--serif); font-style: italic; font-size: 0.98rem; color: #3a3a3a; line-height: 1.45; }
-        .sc-k { font-family: var(--sans); font-style: normal; font-size: 0.68rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #8a8a8a; margin-right: 6px; }
-        .sc-video { position: relative; background: #e9e4df; aspect-ratio: 32 / 9; }
-        .sc-video video { width: 100%; height: 100%; display: block; object-fit: cover; }
-        .sc-tag { position: absolute; bottom: 10px; font-family: var(--sans); font-size: 0.78rem; font-weight: 600; padding: 3px 10px; border-radius: 999px; }
-        .sc-tag.left { left: 10px; background: rgba(38,38,38,0.82); color: #fff; }
-        .sc-tag.right { left: calc(50% + 10px); background: var(--design); color: #fff; }
-        .sc-foot { display: flex; justify-content: space-between; align-items: center; gap: 18px; padding: 10px 20px 11px; border-top: 1px solid #ececec; font-family: var(--sans); }
-        .sc-change { font-size: 0.95rem; color: #3a3a3a; }
-        .sc-result { flex-shrink: 0; font-size: 0.95rem; font-weight: 600; color: #1d7a46; background: #e8f5ee; border-radius: 999px; padding: 5px 14px; }
-        .chips { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; margin-top: 12px; max-width: 1040px; }
-        .chip { font-family: var(--sans); font-size: 0.82rem; font-weight: 500; color: rgba(255,255,255,0.85); background: rgba(255,255,255,0.10);
-                border: 1px solid rgba(255,255,255,0.22); border-radius: 999px; padding: 4px 12px; cursor: pointer; transition: background 0.15s, color 0.15s; }
-        .chip:hover { background: rgba(255,255,255,0.22); color: #fff; }
-        .chip.active { background: #fff; color: #262626; border-color: #fff; }
-        @media (max-width: 800px) { .sc-head, .sc-foot { flex-direction: column; align-items: flex-start; gap: 6px; } .sc-tag { font-size: 0.66rem; bottom: 6px; padding: 2px 8px; } .sc-tag.left { left: 6px; } .sc-tag.right { left: calc(50% + 6px); } }
+        .hero-video video { filter: blur(2px) saturate(0.9); transform: scale(1.03); }
     </style>
 </head>
 <body>
@@ -268,39 +237,6 @@
             <span class="btn soon" aria-disabled="true"><i class="fa-brands fa-github"></i> Code (coming soon)</span>
         </div>
 
-        <div class="showcase" aria-label="Stock robot vs. L2D design on each task">
-            <div class="sc-head">
-                <div class="sc-task"><span class="sc-name">Hurdle</span><span class="sc-robot">Unitree Go2</span></div>
-                <div class="sc-prompt"><span class="sc-k">Prompt</span> &ldquo;<span class="sc-ptext">Hurdle over the wall in front of you: get over it and past it.</span>&rdquo;</div>
-            </div>
-            <div class="sc-video">
-                <video src="videos/hurdle_run2_vs.mp4?v=20261113s" autoplay muted playsinline preload="auto"></video>
-                <span class="sc-tag left">Stock</span><span class="sc-tag right">L2D design</span>
-            </div>
-            <div class="sc-foot">
-                <div class="sc-change"><span class="sc-k">L2D change</span> <span class="sc-ctext">Printed extensions fitted over all four calves</span></div>
-                <div class="sc-result"><i class="fa-solid fa-circle-check"></i> <span class="sc-stext">Clears the wall and keeps running</span></div>
-            </div>
-        </div>
-        <div class="chips" role="tablist">
-            <button class="chip active" data-i="0">Hurdle</button>
-            <button class="chip" data-i="1">Toss</button>
-            <button class="chip" data-i="2">Run Fast</button>
-            <button class="chip" data-i="3">Box Climb</button>
-            <button class="chip" data-i="4">Long Kick</button>
-            <button class="chip" data-i="5">Curling</button>
-            <button class="chip" data-i="6">Free Throw</button>
-            <button class="chip" data-i="7">Scoop</button>
-            <button class="chip" data-i="8">Rocky Slope</button>
-            <button class="chip" data-i="9">Pen Spin</button>
-            <button class="chip" data-i="10">Drone Race</button>
-            <button class="chip" data-i="11">Handover</button>
-            <button class="chip" data-i="12">Soccer</button>
-            <button class="chip" data-i="13">Long Jump</button>
-            <button class="chip" data-i="14">Hammer</button>
-            <button class="chip" data-i="15">USB Insertion</button>
-            <button class="chip" data-i="16">Bin Pick</button>
-        </div>
     </div>
     <div class="hero-foot"><a href="#teaser" aria-label="Scroll down"><i class="fa-solid fa-chevron-down"></i></a></div>
 </section>
@@ -697,31 +633,6 @@ if ('IntersectionObserver' in window) {
     }, { threshold: 0.2 });
     document.querySelectorAll('video').forEach(function (v) { io.observe(v); });
 }
-</script>
-<script>
-(function () {
-    var T = [{"n": "Hurdle", "r": "Unitree Go2", "v": "videos/hurdle_run2_vs.mp4?v=20261113s", "p": "Hurdle over the wall in front of you: get over it and past it.", "c": "Printed extensions fitted over all four calves", "s": "Clears the wall and keeps running"}, {"n": "Toss", "r": "UR5e", "v": "videos/toss_or2_vs.mp4?v=20261208t", "p": "Throw the ball as far as you can.", "c": "Forearm stretched 2.4&times; to 0.96 m, lighter upper arm", "s": "Throws 33 m, vs. 7.9 m for the stock arm"}, {"n": "Run Fast", "r": "Unitree H1", "v": "videos/h1run_vs.mp4?v=20261113s", "p": "Run straight forward as fast as you can and stay on your feet.", "c": "Longer shins, spring blade feet, narrow hips, short torso", "s": "Runs 4.7 m/s, vs. 3.5 m/s for the stock H1"}, {"n": "Box Climb", "r": "Unitree Go2", "v": "videos/climb_attempt_vs.mp4?v=20261113s", "p": "Climb up onto the box in front of you (0.45 m high) and stand on it.", "c": "Flat printed boots on all four feet", "s": "Stands on the box; the stock Go2 falls"}, {"n": "Long Kick", "r": "Unitree Go2", "v": "videos/longkick2_vs.mp4?v=20261113s", "p": "Kick the ball as far as possible from a standing kick.", "c": "Printed kicking foot on the front-right leg", "s": "Ball flies 3.13 m in the air, vs. 1.85 m for stock"}, {"n": "Curling", "r": "Kinova Gen3", "v": "videos/curl_smooth_vs.mp4?v=20261113s", "p": "Slide the stone down the ice and let go of it before the red line.", "c": "Upper arm 3.4 cm shorter, heavier elbow, damped wrist", "s": "Stone stops on the center of the target"}, {"n": "Free Throw", "r": "Unitree G1", "v": "videos/freethrow_or_vs.mp4?v=20261113s", "p": "Shoot it into the hoop without stepping over the line.", "c": "Arm servos retuned: softer right shoulder and elbow", "s": "Ball goes through the hoop"}, {"n": "Scoop", "r": "YAM arm", "v": "videos/yamscoop_vs.mp4?v=20261113s", "p": "Scoop the balls out of the blue bin and tip them into the green bin, as many as you can as fast as you can.", "c": "Gripper replaced by a printed deep-walled scoop", "s": "Moves most of the bin; the stock gripper moves one ball"}, {"n": "Rocky Slope", "r": "ANYmal C", "v": "videos/rocky_fast_vs.mp4?v=20261113s", "p": "Sprint up the rocky slope to the yellow mark at the top.", "c": "Shorter trunk, longer thighs, 7 kg lighter, stiffer motors", "s": "Reaches the mark in 3.3 s, vs. 4.0 s for stock"}, {"n": "Pen Spin", "r": "Sharpa hand", "v": "videos/pen_or_vs.mp4?v=20261113s", "p": "Spin it one full turn without dropping it, ending steady.", "c": "Wider thumb and knuckle travel, softer side-to-side knuckles", "s": "Spins the pen a full turn and holds it"}, {"n": "Drone Race", "r": "Skydio X2", "v": "videos/drone_vs.mp4?v=20261113s", "p": "Fly one lap of the eight-gate race track as fast as you can, touching nothing.", "c": "5 in rotors, smaller body and battery, rotors higher", "s": "Flies the lap faster than the stock drone"}, {"n": "Handover", "r": "Two ALOHA arms", "v": "videos/handover_vs.mp4?v=20261208h", "p": "Hand the cube from one arm to the other as quickly as possible, and hold it steady at the goal.", "c": "Added shoulder joint, telescoping upper arm, 20 cm pedestal", "s": "Hands the cube over in 2.6 s"}, {"n": "Soccer", "r": "Unitree Aliengo", "v": "videos/soccer_strong_vs.mp4?v=20261113s", "p": "Quickly shoot this soccer ball into the top left hand corner of the net.", "c": "Cup-shaped printed feet, heavier calves, lighter trunk", "s": "Shoots into the top-left corner"}, {"n": "Long Jump", "r": "Unitree A1", "v": "videos/longjump_a1_light_vs.mp4?v=20261113s", "p": "Jump as far forward as you can, landing on your feet.", "c": "Pogo legs, flat pads, stronger motors", "s": "Lands far past the stock robot's jump"}, {"n": "Hammer", "r": "Franka + UMI gripper", "v": "videos/hammer_fast_vs.mp4?v=20261113s", "p": "Use the hammer to drive the nail into the wooden board.", "c": "4 cm shorter, lighter fingers with printed pads; stiffer jaw servo", "s": "Drives the nail into the board"}, {"n": "USB Insertion", "r": "Allegro hand", "v": "videos/usb_insert4_vs.mp4?v=20261113s", "p": "The USB flash drive is in your hand: insert it fully into the laptop&rsquo;s USB port.", "c": "Slimmer, shorter fingertips; stiffer index and thumb servos", "s": "Inserts the drive fully into the port"}, {"n": "Bin Pick", "r": "Franka FR3", "v": "videos/binpick_vs.mp4?v=20261202b", "p": "Pick the can up out of the bin &hellip; put it down inside the green bin.", "c": "Generated four-finger gripper with curved claw fingers", "s": "Places the can in the green bin"}];
-    var box = document.querySelector('.showcase'); if (!box) return;
-    var v = box.querySelector('video'), chips = document.querySelectorAll('.chips .chip');
-    var cur = 0, plays = 0, auto = true;
-    function show(i) {
-        cur = i; plays = 0; var t = T[i];
-        box.querySelector('.sc-name').textContent = t.n;
-        box.querySelector('.sc-robot').textContent = t.r;
-        box.querySelector('.sc-ptext').innerHTML = t.p;
-        box.querySelector('.sc-ctext').innerHTML = t.c;
-        box.querySelector('.sc-stext').innerHTML = t.s;
-        chips.forEach(function (c, k) { c.classList.toggle('active', k === i); });
-        v.src = t.v; v.play().catch(function () {});
-    }
-    v.addEventListener('ended', function () {
-        plays += 1;
-        if (!auto || (v.duration < 5 && plays < 2)) { v.currentTime = 0; v.play().catch(function () {}); return; }
-        show((cur + 1) % T.length);
-    });
-    v.addEventListener('timeupdate', function () { if (auto && v.currentTime > 9.5) show((cur + 1) % T.length); });
-    chips.forEach(function (c, k) { c.addEventListener('click', function () { auto = false; show(k); }); });
-})();
 </script>
 </body>
 </html>
